@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>>Add Instruments - UG LAB2</title>
+    <link rel="stylesheet" href="add.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="head">
+    <span class="menubar" onclick="sidebar()">☰</span>
+    <h1>ADD INSTRUMENTS (UG LAB-2)</h1>    
+</div>
+
+<!-- ===== SIDEBAR ===== -->
+<div class="sidebar" id="side">
+    <span class="closebtn" onclick="sidebar()">←</span>
+    <a href="home.php" class="home-link">🏠 Home</a>
+
+    <!-- UG LAB -->
+    <div class="menu-title" onclick="toggleMenu('ugMenu')">
+        UG LAB ▼
+    </div>
+
+    <div class="submenu" id="ugMenu">
+
+        <!-- UG 1 LAB -->
+        <div class="menu-title" onclick="toggleMenu('ug1Menu')">
+            UG 1 LAB ▼
+        </div>
+        <div class="submenu" id="ug1Menu">
+            <a href="ug1add.html">➕ Add Instrument</a>
+            <a href="ug1view.php">👁️ View Instruments</a>
+            <a href="ug1class.php">👨‍🎓 Class Usage</a>
+            <a href="ug1_year.php">📊 Year Usage</a>
+            
+        </div>
+
+        <!-- UG 2 LAB -->
+        <div class="menu-title" onclick="toggleMenu('ug2Menu')">
+            UG 2 LAB ▼
+        </div>
+        <div class="submenu" id="ug2Menu">
+            <a href="ug2add.html">➕ Add Instrument</a>
+            <a href="ug2view.php">👁️ View Instruments</a>
+            <a href="ug2class.php">👨‍🎓 Class Usage</a>
+            <a href="ug2_year.php">📊 Year Usage</a>
+        
+        </div>
+
+    </div>
+
+    <!-- PG LAB -->
+    <div class="menu-title" onclick="toggleMenu('pgMenu')">
+        PG LAB ▼
+    </div>
+    <div class="submenu" id="pgMenu">
+        <a href="pgadd.html">➕ Add Instrument</a>
+        <a href="pgview.php">👁️ View Instruments</a>
+        <a href="pgclass.php">👨‍🎓 Class Usage</a>
+        <a href="pg_year.php">📊 Year Usage</a>
+        
+    </div>
+
+    <!-- STORE ROOM -->
+    <div class="menu-title" onclick="toggleMenu('storeMenu')">
+        STORE ROOM ▼
+    </div>
+    <div class="submenu" id="storeMenu">
+        <a href="store_add.php">➕ Add Instrument</a>
+        <a href="store_view.php">👁️ View Instruments</a>
+    </div>
+
+    <!-- FRIDGE ROOM -->
+    <div class="menu-title" onclick="toggleMenu('fridgeMenu')">
+        FRIDGE ROOM ▼
+    </div>
+    <div class="submenu" id="fridgeMenu">
+        <a href="fridge_add.php">➕ Add Instrument</a>
+        <a href="fridge_view.php">👁️ View Instruments</a>
+    </div>
+
+</div><!-- SIDEBAR -->
+
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="content">
+
+
+
+<form method="POST" action="ug2_add.php" onsubmit="return validateForm()">
+
+ 
+
+<label>Instrument Name:</label>
+<input type="text" name="inst" required>
+
+<label>Category:</label>
+<input type="text" name="cat" required>
+
+<label>Good Condition Quantity:</label>
+<input type="number" name="good_qty" min="0" value="0" required>
+
+<label>Bad Condition Quantity:</label>
+<input type="number" name="bad_qty" min="0" value="0" required>
+
+<label>Discarded Quantity:</label>
+<input type="number" name="discard_qty" min="0" value="0" required>
+
+<label>Used By:</label>
+<select name="used_by" required>
+    <option value="">--Select--</option>
+    <option value="I UG">I UG</option>
+    <option value="II UG">II UG</option>
+    <option value="III UG">III UG</option>
+    <option value="I UG & II UG">I UG & II UG</option>
+    <option value="I UG & III UG">I UG & III UG</option>
+    <option value="II UG & III UG">II UG & III UG</option>
+    <option value="All UG">I, II & III UG</option>
+     <option value="not used">not used</option>
+    <option value="Allied">Allied</option>
+    <option value="Allug1">I UG & Allied</option>
+     <option value="Allug2">II UG & Allied</option>
+    <option value="Allug3">III UG & Allied</option>
+    <option value="All">All</option>
+    <option value="pro">FOR PROJECT</option>
+</select>
+
+
+<label>Academic Year:</label>
+<input type="text" id="acyear" name="acyear" placeholder="2024-2025">
+
+<button type="submit" name="save">Save</button>
+<button type="reset">Reset</button>
+
+</form>
+</div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+function sidebar() {
+    let side = document.getElementById("side");
+    side.style.left = (side.style.left === "0px") ? "-260px" : "0px";
+}
+
+function toggleMenu(id) {
+    let menu = document.getElementById(id);
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+
+function validateForm() {
+let inst = document.querySelector("[name='inst']");
+let cat = document.querySelector("[name='cat']");
+let good = document.querySelector("[name='good_qty']");
+let bad = document.querySelector("[name='bad_qty']");
+let discard = document.querySelector("[name='discard_qty']");
+let used = document.querySelector("[name='used_by']");
+let year = document.querySelector("[name='acyear']");
+
+if (inst.value.trim() === "") {
+    alert("Enter Instrument Name");
+    return false;
+}
+if (cat.value.trim() === "") {
+    alert("Enter Category");
+    return false;
+}
+if (good.value < 0 || bad.value < 0 || discard.value < 0) {
+    alert("Quantity cannot be negative");
+    return false;
+}
+if (used.value === "") {
+    alert("Select Used By");
+    return false;
+}
+if (year.value.trim() === "") {
+    alert("Enter Academic Year");
+    return false;
+}
+}
+</script>
+
+</body>
+</html>

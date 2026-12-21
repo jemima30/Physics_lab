@@ -1,0 +1,140 @@
+/* ===== PAGE RESET ===== */
+body{
+margin:0;
+font-family:"Segoe UI", Arial, sans-serif;
+background:#eef3ff;
+}
+
+/* ===== HEADER ===== */
+.head{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:70px;
+
+background:linear-gradient(90deg,#0a2e8a,#001f5c);
+color:white;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+box-shadow:0 3px 8px rgba(0,0,0,0.3);
+z-index:1000;
+
+}
+
+.page-title{
+font-size:22px;
+font-weight:bold;
+}
+
+/* ===== MAIN CONTENT ===== */
+.main-content{
+
+margin-left:260px;   /* Sidebar width */
+margin-top:90px;
+
+padding:20px;
+
+width:calc(100% - 260px);   /* REMOVE RIGHT EMPTY SPACE */
+box-sizing:border-box;
+
+}
+
+/* ===== ACTION BAR ===== */
+.action-bar{
+
+width:100%;
+display:flex;
+justify-content:flex-end;
+gap:10px;
+margin-bottom:15px;
+
+}
+
+/* BUTTON STYLE */
+.action-bar button{
+
+padding:10px 22px;
+border:none;
+border-radius:6px;
+
+background:#001f5c;
+color:white;
+
+font-size:14px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.action-bar button:hover{
+background:#000f33;
+}
+
+/* ===== TABLE BOX ===== */
+.table-box{
+width:100%;
+}
+
+/* ===== SCROLL ===== */
+.table-scroll{
+
+width:100%;
+overflow-x:auto;
+
+background:white;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+
+}
+
+/* ===== TABLE ===== */
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+/* ===== HEADER ===== */
+thead{
+background:#001f5c;
+color:white;
+}
+
+th{
+padding:14px;
+text-align:center;
+font-size:16px;
+border:1px solid #ddd;
+}
+
+/* ===== BODY ===== */
+td{
+padding:12px;
+text-align:center;
+font-size:15px;
+border:1px solid #ddd;
+}
+
+tbody tr:hover{
+background:#e0e7ff;
+}
+
+/* ===== PRINT ===== */
+@media print{
+
+.sidebar,
+.menubar,
+.action-bar{
+    display:none;
+}
+
+.main-content{
+    margin:0;
+    width:100%;
+}
+
+}

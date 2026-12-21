@@ -1,0 +1,67 @@
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:linear-gradient(120deg,
+        rgb(210,225,255),
+        rgb(240,245,255));
+}
+
+/* Header */
+.head{
+    background:rgb(0,0,140);
+    color:white;
+    padding:12px 20px;
+    display:flex;
+    align-items:center;
+}
+
+.head h1{
+    margin:0 auto;
+    font-size:22px;
+}
+
+.menubar{
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* Form Container */
+.container{
+    width:420px;
+    margin:90px auto 40px;  /* 🔥 header-kitta nalla gap */
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+label{
+    font-weight:bold;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:8px;
+    margin:6px 0 12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+textarea{
+    resize:none;
+    height:70px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:rgb(0,0,140);
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:rgb(30,60,180);
+}

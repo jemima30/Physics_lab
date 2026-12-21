@@ -1,0 +1,151 @@
+/* ===== BODY ===== */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        rgb(208, 231, 255),
+        rgb(166, 208, 255)
+    );
+}
+
+/* ===== HEADER ===== */
+.header{
+    height:70px;
+    background: linear-gradient(90deg,rgb(0,0,128),rgb(30,60,160));
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.3);
+}
+.header h1{
+    margin:0;
+    font-size:24px;
+    letter-spacing:1px;
+    flex-grow:1;
+    text-align:center;
+}
+
+/* ===== FILTERS UNDER HEADER - NO GAP ===== */
+.filters-container {
+    width: 90%;
+    margin: 10px auto 0;     /* ✅ ONLY TOP MARGIN, NO BOTTOM GAP */
+    padding: 15px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.filter-box {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ===== TOP RIGHT EXPORT & PRINT ===== */
+.top-actions{
+    display:flex;
+    gap:10px;
+}
+
+.top-actions button{
+    padding:8px 14px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.top-actions button:hover{
+    background:#1e40af;
+}
+
+/* ===== FORM CONTROLS ===== */
+select,input,button{
+    padding:8px 12px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-size:14px;
+}
+
+/* ===== TABLE - ORIGINAL SPACING + VERTICAL SCROLL ===== */
+/* ===== DYNAMIC HEIGHT TABLE WRAPPER ===== */
+/* ===== PERFECT DYNAMIC SCROLLING TABLE ===== */
+.table-wrapper {
+    width: 90%;
+    margin: 0 auto 20px;
+    max-height: 70vh;        /* ✅ MAX HEIGHT - Scrolls when needed */
+    height: 500px;           /* ✅ FIXED HEIGHT - Always shows scroller */
+    overflow-y: scroll;      /* ✅ ALWAYS SHOWS VERTICAL SCROLLER */
+    overflow-x: hidden;      /* ✅ NO HORIZONTAL */
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.table-wrapper::-webkit-scrollbar {
+    width: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,td{
+    padding:10px;
+    border:1px solid rgb(180,180,180);
+    text-align:center;
+}
+
+th{
+    background: linear-gradient(90deg,rgb(0,0,128),rgb(30,60,160));
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.view,
+.edit,
+.delete{
+    padding:6px 12px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:13px;
+    margin:2px;
+}
+
+.view{ background:rgb(25,135,84); color:white; }
+.edit{ background:rgb(255,193,7); color:black; }
+.delete{ background:rgb(220,53,69); color:white; }
+
+.view:hover{ background:rgb(22,163,74); }
+.edit:hover{ background:rgb(234,179,8); }
+.delete:hover{ background:rgb(185,28,28); }
+
+/* ===== LINKS ===== */
+a{ text-decoration:none; }

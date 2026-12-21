@@ -1,0 +1,125 @@
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.head{
+    height:65px;
+    background: linear-gradient(
+        90deg,
+        rgb(0, 32, 96),
+        rgb(0, 64, 128)
+    );
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    box-shadow:0 4px 8px rgba(0,0,0,0.3);
+}
+
+.head h1{
+    font-size:22px;
+    letter-spacing:1px;
+}
+
+.menubar{
+    position:absolute;
+    left:20px;
+    font-size:26px;
+    cursor:pointer;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    position:fixed;
+    top:65px;
+    left:-260px;
+    width:260px;
+    height:100%;
+    background:rgb(225,235,255);
+    padding:15px;
+    transition:0.3s;
+    overflow-y:auto;
+    box-shadow:2px 0 8px rgba(0,0,0,0.2);
+    z-index:999;
+}
+
+.closebtn{
+    font-size:22px;
+    cursor:pointer;
+    display:block;
+    margin-bottom:15px;
+    color:rgb(0,51,153);
+}
+
+/* ===== HOME LINK ===== */
+.home-link{
+    display:block;
+    padding:10px;
+    background:rgb(0, 64, 128);
+    color:white;
+    text-align:center;
+    border-radius:5px;
+    margin-bottom:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ===== MENU TITLE ===== */
+.menu-title{
+    padding:10px;
+    background:rgb(0, 32, 96);
+    color:white;
+    margin-top:10px;
+    cursor:pointer;
+    border-radius:5px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-weight:bold;
+}
+
+.menu-title:hover{
+    background:rgb(0, 48, 120);
+}
+
+.arrow{
+    font-size:14px;
+}
+
+/* ===== SUB MENU ===== */
+.submenu{
+    display:none;
+    margin-top:5px;
+}
+
+.submenu a{
+    display:block;
+    padding:8px 10px;
+    margin:4px 0;
+    background:white;
+    color:rgb(0, 32, 96);
+    text-decoration:none;
+    border-radius:4px;
+    font-size:14px;
+    border:1px solid rgb(200,200,200);
+}
+
+.submenu a:hover{
+    background:rgb(220,230,255);
+}
+
+/* ===== CONTENT ===== */
+.content{
+    margin-top:80px;
+    padding:20px;
+}

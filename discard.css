@@ -1,0 +1,143 @@
+/* ===== PAGE RESET ===== */
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:#eef3ff;
+}
+
+
+/* ===== HEADER ===== */
+.head{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:70px;
+
+    background:linear-gradient(90deg,#0a2e8a,#001f5c);
+    color:white;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    box-shadow:0 3px 8px rgba(0,0,0,0.3);
+    z-index:1000;
+}
+
+.menubar{
+    position:absolute;
+    left:20px;
+    font-size:26px;
+    cursor:pointer;
+}
+
+.page-title{
+    font-size:24px;
+    font-weight:bold;
+}
+
+
+/* ===== MAIN CONTENT ===== */
+.main-content{
+    margin-top:90px;
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;   /* 🔥 Stack items vertically */
+    align-items:center;      /* 🔥 Center horizontally */
+}
+
+/* ===== TABLE BOX ===== */
+.table-box{
+    width:90%;
+    max-width:1200px;
+}
+
+/* ===== ACTION BAR ===== */
+.action-bar{
+    width:100%;
+    display:flex;
+    justify-content:flex-end;  /* Buttons right side */
+    margin-bottom:15px;
+    gap:10px;
+}
+
+/* ===== BUTTON ===== */
+.action-bar button{
+    padding:10px 22px;
+    border:none;
+    border-radius:6px;
+
+    background:#001f5c;
+    color:white;
+
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.action-bar button:hover{
+    background:#000f33;
+}
+
+
+/* ===== TABLE SCROLL ===== */
+.table-scroll{
+    width:100%;
+    overflow-x:auto;
+
+    background:white;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+/* ===== TABLE ===== */
+table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:900px;
+}
+
+
+/* HEADER */
+thead{
+    background:#001f5c;
+    color:white;
+}
+
+th{
+    padding:14px;
+    text-align:center;
+    font-size:16px;
+    border:1px solid #ddd;
+}
+
+
+/* BODY */
+td{
+    padding:12px;
+    text-align:center;
+    font-size:15px;
+    border:1px solid #ddd;
+}
+
+tbody tr:hover{
+    background:#e0e7ff;
+}
+
+
+/* ===== SCROLLBAR ===== */
+.table-scroll::-webkit-scrollbar{
+    height:10px;
+}
+
+.table-scroll::-webkit-scrollbar-track{
+    background:#d6e0ff;
+}
+
+.table-scroll::-webkit-scrollbar-thumb{
+    background:#001f5c;
+    border-radius:10px;
+}

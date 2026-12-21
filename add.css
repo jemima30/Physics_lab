@@ -1,0 +1,150 @@
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, lightblue, white);
+}
+
+/* ===== HEADER ===== */
+h1 {
+    text-align: center;
+    background-color: navy;
+    color: white;
+    padding: 18px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* ===== FORM CONTAINER ===== */
+form {
+    width: 420px;
+    margin: 60px auto;
+    background-color: white;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px gray;
+    border-top: 6px solid royalblue;
+}
+
+/* ===== LABELS ===== */
+label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: darkblue;
+}
+
+/* ===== INPUTS & SELECT ===== */
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid steelblue;
+    background-color: aliceblue;
+    font-size: 14px;
+}
+
+/* ===== FOCUS EFFECT ===== */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: navy;
+    background-color: white;
+}
+
+/* ===== BUTTON CONTAINER ===== */
+.buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* ===== BUTTON COMMON ===== */
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 22px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* ===== SAVE BUTTON ===== */
+button.save {
+    background: linear-gradient(to right, navy, royalblue);
+    color: white;
+}
+
+/* ===== RESET BUTTON ===== */
+button.reset {
+    background: linear-gradient(to right, gray, darkgray);
+    color: white;
+    margin-left: 12px;
+}
+
+/* ===== HOVER EFFECT ===== */
+button:hover {
+    transform: scale(1.05);
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    position: fixed;
+    top: 70px;
+    left: -260px;
+    width: 260px;
+    height: 100%;
+    background: rgb(0, 0, 128);
+    transition: 0.4s;
+    padding-top: 10px;
+}
+
+/* ===== SIDEBAR CLOSE BUTTON ===== */
+.closebtn {
+    font-size: 22px;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* ===== MENU TITLE ===== */
+.menu-title {
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.menu-title:hover {
+    background: rgb(28, 63, 170);
+}
+
+/* ===== ARROW ===== */
+.arrow {
+    float: right;
+}
+
+/* ===== SUBMENU ===== */
+.submenu {
+    display: none;
+    background: rgb(13, 27, 94);
+}
+
+/* ===== SUBMENU LINKS ===== */
+.submenu a {
+    display: block;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.submenu a:hover {
+    background: rgb(39, 75, 219);
+}

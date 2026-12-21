@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, rgb(210, 230, 255), rgb(180, 210, 255));
+    margin: 0;
+    padding: 0;
+}
+
+.edit-container{
+    max-width: 500px;
+    margin: 50px auto;
+    background: rgb(240, 248, 255);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 128, 0.2);
+    border: 1px solid rgb(200, 220, 255);
+}
+
+.edit-container h2{
+    text-align: center;
+    color: rgb(0, 31, 84);
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.form-group{
+    margin-bottom: 20px;
+}
+
+.form-group label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: rgb(20, 40, 80);
+}
+
+.form-group input, 
+.form-group select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(150, 180, 220);
+    border-radius: 8px;
+    font-size: 15px;
+    background: rgb(255, 255, 255);
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus, 
+.form-group select:focus{
+    border-color: rgb(0, 60, 128);
+    box-shadow: 0 0 5px rgba(0, 60, 128, 0.3);
+    outline: none;
+}
+
+.form-actions{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.update-btn{
+    background: linear-gradient(90deg, rgb(0, 31, 84), rgb(0, 63, 136));
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.update-btn:hover{
+    opacity: 0.9;
+    transform: scale(1.03);
+}
